@@ -60,6 +60,7 @@ If you have a project that needs custom development, framework integration, busi
     <td>Go Web framework for business applications, built around a lightweight core and installable capabilities</td>
   </tr>
   <tr>
+    <td ><strong>Go orm</strong></td>
     <td><a href="https://github.com/duxweb/oro"><strong>Oro</strong></a></td>
     <td>Generic-first ORM for Go</td>
   </tr>
@@ -69,6 +70,7 @@ If you have a project that needs custom development, framework integration, busi
     <td>PHP 8 based AI application system</td>
   </tr>
   <tr>
+    <td ><strong>php framework</strong></td>
     <td><a href="https://github.com/duxweb/dux-lite"><strong>dux-lite</strong></a></td>
     <td>Lightweight PHP framework based on Slim</td>
   </tr>
@@ -78,6 +80,7 @@ If you have a project that needs custom development, framework integration, busi
     <td>Vue 3 headless admin framework</td>
   </tr>
   <tr>
+    <td ><strong>docs framework</strong></td>
     <td><a href="https://github.com/duxweb/vela"><strong>vela</strong></a></td>
     <td>Astro documentation framework used by Dux projects</td>
   </tr>
@@ -87,6 +90,7 @@ If you have a project that needs custom development, framework integration, busi
     <td>Native connected terminal for AI agent development</td>
   </tr>
   <tr>
+    <td ><strong>codux mobile</strong></td>
     <td><a href="https://github.com/duxweb/codux-flutter"><strong>codux-flutter</strong></a></td>
     <td>Mobile companion for the Codux terminal workspace</td>
   </tr>
