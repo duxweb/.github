@@ -55,7 +55,7 @@ If you have a project that needs custom development, framework integration, busi
     <td>Modular Go application platform combining Runa, Oro, and Lumi</td>
   </tr>
   <tr>
-    <td rowspan="2"><strong>Go ecosystem</strong></td>
+    <td ><strong>Go ecosystem</strong></td>
     <td><a href="https://github.com/duxweb/runa"><strong>Runa</strong></a></td>
     <td>Go Web framework for business applications, built around a lightweight core and installable capabilities</td>
   </tr>
