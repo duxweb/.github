@@ -50,7 +50,7 @@ If you have a project that needs custom development, framework integration, busi
     <th align="left">Focus</th>
   </tr>
   <tr>
-    <td rowspan="2"><strong>Go admin</strong></td>
+    <td><strong>Go admin</strong></td>
     <td><a href="https://github.com/duxweb/aula"><strong>Aula</strong></a></td>
     <td>Modular Go application platform combining Runa, Oro, and Lumi</td>
   </tr>
